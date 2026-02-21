@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 26, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/EmanuelleMiranda/Downloads/despachante-mvp/src/lib/supabaseServer.ts"],"sourcesContent":["import { cookies } from 'next/headers';\nimport { createServerComponentClient } from '@supabase/auth-helpers-nextjs';\n\nexport function supabaseServer() {\n  return createServerComponentClient({ cookies });\n}\n"],"names":[],"mappings":";;;;AAAA;AACA;;;AAEO,SAAS;IACd,OAAO,IAAA,uMAA2B,EAAC;QAAE,SAAA,0IAAO;IAAC;AAC/C"}},
+    {"offset": {"line": 43, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/EmanuelleMiranda/Downloads/despachante-mvp/src/app/page.tsx"],"sourcesContent":["import { redirect } from 'next/navigation';\nimport { supabaseServer } from '@/lib/supabaseServer';\n\nexport default async function Home() {\n  const supabase = supabaseServer();\n  const { data } = await supabase.auth.getSession();\n\n  if (data.session) {\n    redirect('/dashboard');\n  }\n\n  redirect('/login');\n}\n"],"names":[],"mappings":";;;;AAAA;AAAA;AACA;;;AAEe,eAAe;IAC5B,MAAM,WAAW,IAAA,8IAAc;IAC/B,MAAM,EAAE,IAAI,EAAE,GAAG,MAAM,SAAS,IAAI,CAAC,UAAU;IAE/C,IAAI,KAAK,OAAO,EAAE;QAChB,IAAA,iMAAQ,EAAC;IACX;IAEA,IAAA,iMAAQ,EAAC;AACX"}}]
+}

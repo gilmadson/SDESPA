@@ -1,0 +1,40 @@
+# dependências
+node_modules/
+
+# logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# variáveis de ambiente (NUNCA versionar)
+.env
+.env.*
+!.env.example
+
+# builds / outputs
+dist/
+build/
+out/
+
+# cobertura de testes
+coverage/
+.nyc_output/
+
+# cache
+.cache/
+.tmp/
+temp/
+.eslintcache
+*.tsbuildinfo
+
+# sistema operacional / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# archives
+*.tgz
